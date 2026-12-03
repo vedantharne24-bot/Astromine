@@ -23,8 +23,8 @@ app.add_middleware(
 )
 
 # --- AI COMMANDER SETUP ---
-# Get a free API key from https://aistudio.google.com/
-genai.configure(api_key="AIzaSyDvcgQTbKC1SxnB2waHxh3sxVbBqV0WllE")
+# Set the GEMINI_API_KEY environment variable (free key: https://aistudio.google.com/)
+genai.configure(api_key=os.getenv("GEMINI_API_KEY"))
 
 class MissionTelemetry(BaseModel):
     distance_km: float
